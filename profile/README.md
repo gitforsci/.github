@@ -16,7 +16,7 @@ Each workshop iteration runs in its own GitHub organisation, started from the te
 |---|---|---|---|---|---|
 | ETH Zurich CIS retreat | [gitforsci-cis](https://github.com/gitforsci-cis) | <https://gitforsci-cis.github.io/website/> | 27 May 2025 | Two hours, RStudio | cites canonical |
 | Global Health Engineering, ETH Zurich | [gitforsci-ghe](https://github.com/gitforsci-ghe) | <https://gitforsci-ghe.github.io/website/> | 15 July 2026 | Four hours, RStudio and terminal | [10.5281/zenodo.21704114](https://doi.org/10.5281/zenodo.21704114) |
-| Research Data Conference 2026, Bern | [gitforsci-rdc](https://github.com/gitforsci-rdc) | <https://gitforsci-rdc.github.io/website/> | 20 November 2026 | Two hours, GitHub Desktop, with a part for educators | cites canonical |
+| Research Data Conference 2026, Bern | [gitforsci-rdc](https://github.com/gitforsci-rdc) | <https://gitforsci-rdc.github.io/website/> | 20 November 2026 | Two hours, GitHub Desktop, with a part for educators | [10.5281/zenodo.24777543](https://doi.org/10.5281/zenodo.24777543) |
 
 What each iteration taught:
 
